@@ -1,0 +1,17 @@
+Source,Language,DX,recordings,participants,mmse_recordings
+ADReSS-M,el,HC,28,28,28
+ADReSS-M,el,pAD,26,26,26
+ADReSSo,en,HC,115,115,114
+ADReSSo,en,pAD,122,122,122
+English Lu Corpus,en,HC,27,27,0
+English Lu Corpus,en,MCI,2,2,0
+English Lu Corpus,en,pAD,16,16,0
+Kempler,en,pAD,4,4,3
+NCMMSC,zh,HC,29,29,0
+NCMMSC,zh,MCI,75,46,0
+NCMMSC,zh,pAD,17,17,0
+TAUKDIAL,en,HC,93,31,93
+TAUKDIAL,en,MCI,153,51,153
+TAUKDIAL,zh,HC,129,43,129
+TAUKDIAL,zh,MCI,132,44,132
+Taiwanese Lu Corpus,zh,pAD,51,50,0
